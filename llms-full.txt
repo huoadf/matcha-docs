@@ -15,7 +15,7 @@
 >   `"matcha": { "serverUrl": "http://127.0.0.1:8765/mcp" }` inside `"mcpServers"`.
 > To add to Codex: run `codex mcp add matcha --url http://127.0.0.1:8765/mcp`
 
-> **Latest version:** version-2c6fd5e09aaf4cfa (Nov 17 2026)
+> **Latest version:** version-a6be0dc9d0dd480e (Dec 1 2026)
 > **Website:** https://matcha-latte.win
 
 
@@ -32,8 +32,8 @@ This is the documentation for the Matcha LuaVM.
 Matcha **is not an executor** — it does not hook any functions in the Roblox engine. Instead it emulates them externally, which makes it completely undetected, but also means it has no direct access to internal Roblox API functions.
 
 > **[success]**
-**Changelogs (Nov 17 2026)**
-- **Version:** [version-2c6fd5e09aaf4cfa](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-2c6fd5e09aaf4cfa)
+**Changelogs (Dec 1 2026)**
+- **Version:** [version-a6be0dc9d0dd480e](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-a6be0dc9d0dd480e)
 - Updated to the latest version
 
 *Run loader to update* · [Full changelogs →](/matcha/changelogs)
@@ -3464,6 +3464,14 @@ Group: Reference
 # Changelogs
 
 Complete, unfiltered release logs and updates for Matcha from 2025 to 2026.
+
+---
+
+## [12/01/26 17:52:00] — vault
+
+#### Version: [version-a6be0dc9d0dd480e](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-a6be0dc9d0dd480e)
+#### Changelogs
+- Updated to the latest version
 
 ---
 
