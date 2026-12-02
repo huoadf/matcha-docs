@@ -5,11 +5,10 @@ Matcha **is not an executor** — it does not hook any functions in the Roblox e
 {% endhint %}
 
 {% hint style="success" %}
-**Changelogs (Dec 1 2026)**
-- **Version:** [version-a6be0dc9d0dd480e](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-a6be0dc9d0dd480e)
-- Updated to the latest version
+**Changelogs (Dec 2 2026)**
+- Fixed Auth
 
-*Run loader to update* · [Full changelogs →](/matcha/changelogs)
+*Run loader to update (required)* · [Full changelogs →](/matcha/changelogs)
 {% endhint %}
 
 ## Browse the docs
