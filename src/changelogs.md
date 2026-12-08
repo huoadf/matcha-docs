@@ -4,6 +4,19 @@ Complete, unfiltered release logs and updates for Matcha from 2025 to 2026.
 
 ---
 
+## [12/08/26 19:26:00] — vault
+
+#### Version: [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
+#### General
+- Updated to the latest version
+- Visualize individual waypoint
+- Rename Waypoint
+- Keybind to individual waypoint
+- Part Percentage for Silent Aim Hit Part
+#### Run loader to update
+
+---
+
 ## [12/02/26 22:42:00] — vault
 
 #### Changelogs

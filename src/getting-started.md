@@ -5,10 +5,13 @@ Matcha **is not an executor** — it does not hook any functions in the Roblox e
 {% endhint %}
 
 {% hint style="success" %}
-**Changelogs (Dec 2 2026)**
-- Fixed Auth
+**Changelogs (Dec 8 2026)**
+- **Version:** [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
+- Updated to the latest version
+- Visualize individual waypoint, Rename Waypoint & Keybind to individual waypoint
+- Part Percentage for Silent Aim Hit Part
 
-*Run loader to update (required)* · [Full changelogs →](/matcha/changelogs)
+*Run loader to update* · [Full changelogs →](/matcha/changelogs)
 {% endhint %}
 
 ## Browse the docs

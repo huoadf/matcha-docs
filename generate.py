@@ -452,7 +452,7 @@ llms_full_content = ["""# Matcha — LuaVM Documentation
 >   `"matcha": { "serverUrl": "http://127.0.0.1:8765/mcp" }` inside `"mcpServers"`.
 > To add to Codex: run `codex mcp add matcha --url http://127.0.0.1:8765/mcp`
 
-> **Latest version:** version-a6be0dc9d0dd480e (Dec 1 2026)
+> **Latest version:** version-70bb79661b974de9 (Dec 8 2026)
 > **Website:** https://matcha-latte.win
 
 """]

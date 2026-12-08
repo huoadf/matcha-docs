@@ -15,7 +15,7 @@
 >   `"matcha": { "serverUrl": "http://127.0.0.1:8765/mcp" }` inside `"mcpServers"`.
 > To add to Codex: run `codex mcp add matcha --url http://127.0.0.1:8765/mcp`
 
-> **Latest version:** version-a6be0dc9d0dd480e (Dec 1 2026)
+> **Latest version:** version-70bb79661b974de9 (Dec 8 2026)
 > **Website:** https://matcha-latte.win
 
 
@@ -32,10 +32,13 @@ This is the documentation for the Matcha LuaVM.
 Matcha **is not an executor** — it does not hook any functions in the Roblox engine. Instead it emulates them externally, which makes it completely undetected, but also means it has no direct access to internal Roblox API functions.
 
 > **[success]**
-**Changelogs (Dec 2 2026)**
-- Fixed Auth
+**Changelogs (Dec 8 2026)**
+- **Version:** [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
+- Updated to the latest version
+- Visualize individual waypoint, Rename Waypoint & Keybind to individual waypoint
+- Part Percentage for Silent Aim Hit Part
 
-*Run loader to update (required)* · [Full changelogs →](/matcha/changelogs)
+*Run loader to update* · [Full changelogs →](/matcha/changelogs)
 
 ## Browse the docs
 
@@ -3463,6 +3466,19 @@ Group: Reference
 # Changelogs
 
 Complete, unfiltered release logs and updates for Matcha from 2025 to 2026.
+
+---
+
+## [12/08/26 19:26:00] — vault
+
+#### Version: [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
+#### General
+- Updated to the latest version
+- Visualize individual waypoint
+- Rename Waypoint
+- Keybind to individual waypoint
+- Part Percentage for Silent Aim Hit Part
+#### Run loader to update
 
 ---
 
