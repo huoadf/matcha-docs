@@ -5,11 +5,11 @@ Matcha **is not an executor** — it does not hook any functions in the Roblox e
 {% endhint %}
 
 {% hint style="success" %}
-**Changelogs (Dec 8 2026)**
-- **Version:** [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
+**Changelogs (Dec 16 2026)**
+- **Version:** [version-dd5930ab197f4590](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-dd5930ab197f4590)
 - Updated to the latest version
-- Visualize individual waypoint, Rename Waypoint & Keybind to individual waypoint
-- Part Percentage for Silent Aim Hit Part
+- Fixed FOV, Lighting doesn't force applying
+- Fixed Noclip
 
 *Run loader to update* · [Full changelogs →](/matcha/changelogs)
 {% endhint %}

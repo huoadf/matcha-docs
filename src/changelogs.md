@@ -4,6 +4,17 @@ Complete, unfiltered release logs and updates for Matcha from 2025 to 2026.
 
 ---
 
+## [12/16/26 18:48:00] — vault
+
+#### Version: [version-dd5930ab197f4590](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-dd5930ab197f4590)
+#### General
+- Updated to the latest version
+- Fixed FOV, Lighting doesn't force applying
+- Fixed Noclip
+#### Run loader to update
+
+---
+
 ## [12/08/26 19:26:00] — vault
 
 #### Version: [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
