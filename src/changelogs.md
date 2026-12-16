@@ -15,6 +15,15 @@ Complete, unfiltered release logs and updates for Matcha from 2025 to 2026.
 
 ---
 
+## [12/09/26 00:00:00] — vault
+
+#### General
+- Fixed Attributes (this will fix for majority of scripts that uses attribute)
+- Fixed Team Check on Rivals
+#### Run loader to update
+
+---
+
 ## [12/08/26 19:26:00] — vault
 
 #### Version: [version-70bb79661b974de9](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-70bb79661b974de9)
