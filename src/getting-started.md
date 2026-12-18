@@ -5,11 +5,9 @@ Matcha **is not an executor** — it does not hook any functions in the Roblox e
 {% endhint %}
 
 {% hint style="success" %}
-**Changelogs (Dec 16 2026)**
-- **Version:** [version-dd5930ab197f4590](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-dd5930ab197f4590)
+**Changelogs (Dec 18 2026)**
+- **Version:** [version-43c2aca1168645f1](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-43c2aca1168645f1)
 - Updated to the latest version
-- Fixed FOV, Lighting doesn't force applying
-- Fixed Noclip
 
 *Run loader to update* · [Full changelogs →](/matcha/changelogs)
 {% endhint %}
