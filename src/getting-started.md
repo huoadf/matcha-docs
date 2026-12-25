@@ -5,8 +5,8 @@ Matcha **is not an executor** — it does not hook any functions in the Roblox e
 {% endhint %}
 
 {% hint style="success" %}
-**Changelogs (Dec 19 2026)**
-- **Version:** [version-c1f9d027352b4852](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-c1f9d027352b4852)
+**Changelogs (Dec 25 2026)**
+- **Version:** [version-52ce6b53b208434f](https://rdd.whatexpsare.online/?channel=LIVE&binaryType=WindowsPlayer&version=version-52ce6b53b208434f)
 - Updated to the latest version
 
 *Run loader to update* · [Full changelogs →](/matcha/changelogs)
